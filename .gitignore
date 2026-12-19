@@ -1,0 +1,14 @@
+.env*
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.log
+*.wav
+*.onnx
+*.gguf
+*.whl
+*.tar*
+sv/
+para/
+wheels/
